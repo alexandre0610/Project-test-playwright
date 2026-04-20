@@ -7,9 +7,10 @@ test('first test', async function ({page}) {
 })
 
 // avec la fonction fléché : plus lisible et courte
-test('second test', async({page})=> {
+test('second test',{tag:"@invalide"}, async({page})=> {
     // aller au site sauce demo
     await page.goto("https://www.saucedemo.com/")
+    
     
 })
 
